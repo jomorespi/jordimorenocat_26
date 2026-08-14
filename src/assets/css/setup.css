@@ -1,1 +1,5 @@
+@view-transition {
+    navigation: auto;
+}
+
 @layer reset, variables, defaults, layout, utilities, components;
