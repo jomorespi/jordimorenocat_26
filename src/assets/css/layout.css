@@ -7,7 +7,7 @@
     }
 
     .container-lg {
-        width: 117rem;
+        width: 92rem;
         max-width: calc(100% - 3rem);
         margin-inline: auto;
     }
